@@ -7,7 +7,7 @@
 		<!-- PanoramicData.Microsoft.Defender.Api -->
 		<PackageVersion Include="Azure.Core" Version="1.65.0" />
 		<PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
-		<PackageVersion Include="Refit" Version="17.1.0" />
+		<PackageVersion Include="Refit" Version="18.1.0" />
 		<PackageVersion Include="Refit.Reflection" Version="17.1.0" />
 		<!-- Test projects -->
 		<PackageVersion Include="Azure.Identity" Version="1.21.0" />
